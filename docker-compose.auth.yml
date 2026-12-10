@@ -31,7 +31,7 @@ services:
       init:
         condition: service_completed_successfully
       keycloak:
-        condition: service_started
+        condition: service_healthy
 
   init:
     build:
